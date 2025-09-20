@@ -1,0 +1,37 @@
+.App {
+    max-width: 1200px;
+    margin: 30px auto 0 auto;
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.task {
+    display: block;
+    width: fit-content;
+    padding: 5px;
+    border: 1px solid #000;
+    border-radius: 4px;
+    cursor: default;
+}
+
+.red {
+    color: red;
+}
+
+.blue {
+    color: blue;
+}
+
+.red:hover,
+.blue:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.button {
+    cursor: pointer;
+}
